@@ -1,0 +1,40 @@
+.karte {
+    display: flex;
+    justify-content: left;
+    flex-wrap: wrap;
+    gap: 25px;
+    
+}
+
+.karta {
+    border: 6px solid black;
+    border-radius: 8px;
+    width: 160px;
+    
+}
+
+.Povratak {
+bottom: 20px;
+right: 20px;
+position: fixed;
+}
+
+ a{
+            position: fixed;
+            right: 0px;
+            bottom: 0px;
+        }
+        .karta{
+            position: absolute;
+            z-index: 1;
+            }
+    .karta1{
+        position: absolute;
+        z-index: 2;
+        top: 50px;
+    }
+    .karta2{
+        position: absolute;
+        z-index:3 ;
+        top: 100px;
+    }
